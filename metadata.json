@@ -1,0 +1,8 @@
+{
+  "name": "Remix Dr. Deyu Zhou — Fiber Optics, Interconnectivity \u0026 Photonics",
+  "description": "Personal website of Dr. Deyu Zhou (Ph.D., Princeton University), showcasing 25+ years of leadership and innovation in fiber optics, high-speed optical interconnectivity, photonic integrated circuits, and lightwave research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
