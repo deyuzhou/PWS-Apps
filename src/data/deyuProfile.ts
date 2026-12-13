@@ -19,8 +19,7 @@ export const DEYU_PROFILE = {
   phone: '408-596-1882',
   phoneHref: 'tel:4085961882',
   email: 'deyuzhou@alumni.princeton.edu',
-  resumePath:
-    '/assets/aistudio/Deyu_Zhou_PhD_leader_in_business_and_technology_March2026_e5adac54.pdf',
+  resumePath: `${import.meta.env.BASE_URL}assets/aistudio/Deyu_Zhou_PhD_leader_in_business_and_technology_March2026_e5adac54.pdf`,
   resumeDownloadName: 'Deyu_Zhou_PhD_Resume_March2026.pdf',
   heroKicker: 'Princeton Ph.D. · Photonics, AI · Los Gatos, CA',
   heroHeadline: 'Lightwave Architecture for AI-Scale Interconnects.',
